@@ -27,5 +27,5 @@ Currently studying Software Development in college (3rd year).
 
 ### 📫 How to reach me:
 * Email: lirizzok@gmail.com
-* Portfolio: [ссылка на арт-портфолио](https://www.artstation.com/li_rizzo)
+* Portfolio: [Art](https://www.artstation.com/li_rizzo)
 
